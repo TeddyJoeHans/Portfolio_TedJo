@@ -148,7 +148,7 @@ export const Initial_SKILL = [
     kategori: "Networking",
     skor: 9.4,
     icon: "bi bi-diagram-3-fill",
-    deskripsi: "PROFINET, EtherNet/IP, Modbus TCP, managed switches & VLAN topology.",
+    deskripsi: "PROFIBUS,PROFINET, EtherNet/IP, Modbus TCP, Modbus RTU, HART, managed switches & VLAN topology.",
   },
   {
     id: 6,
